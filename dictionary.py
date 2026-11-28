@@ -3,140 +3,160 @@ words = {
         "Hausa": "Tuffa",
         "Yoruba": "Apu",
         "Idoma": "ikpochi",
-        "Rakuba": "Amanguro Amimise"
+        "Rakuba": "Amanguro Amimise",
+        "Igbo": "Apụl"
     },
 
     "Water": {
         "Hausa": "Ruwa",
         "Yoruba": "Omi",
         "Idoma": "Enyinkpo",
-        "Rakuba": "Imah"
+        "Rakuba": "Imah",
+        "Igbo": "Mmiri"
     },
 
     "Book": {
         "Hausa": "Littafi",
         "Yoruba": "Iwe",
         "Idoma": "Okpa",
-        "Rakuba": "Atakarda"
+        "Rakuba": "Atakarda",
+        "Igbo": "Akwụkwọ"
     },
 
     "Happy": {
         "Hausa": "Farin ciki / Murna",
         "Yoruba": "Ayo",
         "Idoma": "ogweye",
-        "Rakuba": "Imesh"
+        "Rakuba": "Imesh",
+        "Igbo": "Obi ụtọ"
     },
 
     "School": {
         "Hausa": "Makaranta",
         "Yoruba": "Ile-eko",
         "Idoma": "Unokpa",
-        "Rakuba": "Kachi imasa iwak"
+        "Rakuba": "Kachi imasa iwak",
+        "Igbo": "Ụlọ akwụkwọ"
     },
 
     "Dog": {
         "Hausa": "Kare",
         "Yoruba": "Aja",
         "Idoma": "Ewo",
-        "Rakuba": "Iwu"
+        "Rakuba": "Iwu",
+        "Igbo": "Nkịta"
     },
 
     "Sun": {
         "Hausa": "Rana",
         "Yoruba": "Oorun",
         "Idoma": "Eno",
-        "Rakuba": "Uhel"
+        "Rakuba": "Uhel",
+        "Igbo": "Anyanwụ"
     },
 
     "House": {
         "Hausa": "Gida",
         "Yoruba": "Ile",
         "Idoma": "Ole",
-        "Rakuba": "Kikoh"
+        "Rakuba": "Kikoh",
+        "Igbo": "Ụlọ"
     },
 
     "Chair": {
         "Hausa": "Kujera",
         "Yoruba": "Aga",
         "Idoma": "Ochi",
-        "Rakuba": "Ikujira"
+        "Rakuba": "Ikujira",
+        "Igbo": "Oche"
     },
 
     "Money": {
         "Hausa": "Kuɗi",
         "Yoruba": "Owo",
         "Idoma": "ijeh",
-        "Rakuba": "Inkarahi"
+        "Rakuba": "Inkarahi",
+        "Igbo": "Ego"
     },
 
     "River": {
         "Hausa": "Kogi",
         "Yoruba": "Odo",
         "Idoma": "okpa",
-        "Rakuba": "Edeam"
+        "Rakuba": "Edeam",
+        "Igbo": "Osimiri"
     },
 
     "Flower": {
         "Hausa": "Fure",
         "Yoruba": "Ododo",
         "Idoma": "ododo",
-        "Rakuba": "Kuvu kuchiching"
+        "Rakuba": "Kuvu kuchiching",
+        "Igbo": "Ifuru"
     },
 
     "Bread": {
         "Hausa": "Burodi",
         "Yoruba": "Buredi",
         "Idoma": "igbo",
-        "Rakuba": "Ebredi"
+        "Rakuba": "Ebredi",
+        "Igbo": "Achịcha"
     },
 
     "Car": {
         "Hausa": "Mota",
         "Yoruba": "Oko ayokele",
         "Idoma": "Umoto",
-        "Rakuba": "Umatu"
+        "Rakuba": "Umatu",
+        "Igbo": "Ụgbọ ala"
     },
 
     "Moon": {
         "Hausa": "Wata",
         "Yoruba": "Osupa",
         "Idoma": "Oya",
-        "Rakuba": "Uhel"
+        "Rakuba": "Uhel",
+        "Igbo": "Ọnwa"
     },
 
     "Friend": {
         "Hausa": "Aboki",
         "Yoruba": "Ore",
         "Idoma": "oklobia",
-        "Rakuba": "Uzanamui"
+        "Rakuba": "Uzanamui",
+        "Igbo": "Enyi"
     },
 
     "Table": {
         "Hausa": "Tebur",
         "Yoruba": "Tabili",
         "Idoma": "ochi olode chor",
-        "Rakuba": "Etebur"
+        "Rakuba": "Etebur",
+        "Igbo": "Tebụl"
     },
 
     "Rain": {
         "Hausa": "Ruwan sama",
         "Yoruba": "Ojo",
         "Idoma": "Owo",
-        "Rakuba": "Awuru"
+        "Rakuba": "Awuru",
+        "Igbo": "Mmiri ozuzo"
     },
 
     "Bird": {
         "Hausa": "Tsuntsu",
         "Yoruba": "Eye",
         "Idoma": "igbano",
-        "Rakuba": "Ingyul"
+        "Rakuba": "Ingyul",
+        "Igbo": "Nnụnụ"
     },
 
     "Light": {
         "Hausa": "Haske",
         "Yoruba": "Imole",
         "Idoma": "ola omebe",
-        "Rakuba": "Bachai"
+        "Rakuba": "Bachai",
+        "Igbo": "Ìhè"
     }
 }
 
