@@ -2,7 +2,7 @@ words = {
     "Apple": {
         "Hausa": "Tuffa",
         "Yoruba": "Apu",
-        "Idoma": "",
+        "Idoma": "ikpochi",
         "Rakuba": "Amanguro Amimise"
     },
 
@@ -23,7 +23,7 @@ words = {
     "Happy": {
         "Hausa": "Farin ciki / Murna",
         "Yoruba": "Ayo",
-        "Idoma": "",
+        "Idoma": "ogweye",
         "Rakuba": "Imesh"
     },
 
@@ -44,7 +44,7 @@ words = {
     "Sun": {
         "Hausa": "Rana",
         "Yoruba": "Oorun",
-        "Idoma": "",
+        "Idoma": "Eno",
         "Rakuba": "Uhel"
     },
 
@@ -65,28 +65,28 @@ words = {
     "Money": {
         "Hausa": "Kuɗi",
         "Yoruba": "Owo",
-        "Idoma": "",
+        "Idoma": "ijeh",
         "Rakuba": "Inkarahi"
     },
 
     "River": {
         "Hausa": "Kogi",
         "Yoruba": "Odo",
-        "Idoma": "",
+        "Idoma": "okpa",
         "Rakuba": "Edeam"
     },
 
     "Flower": {
         "Hausa": "Fure",
         "Yoruba": "Ododo",
-        "Idoma": "",
+        "Idoma": "ododo",
         "Rakuba": "Kuvu kuchiching"
     },
 
     "Bread": {
         "Hausa": "Burodi",
         "Yoruba": "Buredi",
-        "Idoma": "",
+        "Idoma": "igbo",
         "Rakuba": "Ebredi"
     },
 
@@ -107,14 +107,14 @@ words = {
     "Friend": {
         "Hausa": "Aboki",
         "Yoruba": "Ore",
-        "Idoma": "Okpa",
+        "Idoma": "oklobia",
         "Rakuba": "Uzanamui"
     },
 
     "Table": {
         "Hausa": "Tebur",
         "Yoruba": "Tabili",
-        "Idoma": "",
+        "Idoma": "ochi olode chor",
         "Rakuba": "Etebur"
     },
 
@@ -128,14 +128,14 @@ words = {
     "Bird": {
         "Hausa": "Tsuntsu",
         "Yoruba": "Eye",
-        "Idoma": "",
+        "Idoma": "igbano",
         "Rakuba": "Ingyul"
     },
 
     "Light": {
         "Hausa": "Haske",
         "Yoruba": "Imole",
-        "Idoma": "",
+        "Idoma": "ola omebe",
         "Rakuba": "Bachai"
     }
 }
