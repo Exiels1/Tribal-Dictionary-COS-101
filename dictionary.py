@@ -3,7 +3,7 @@ words = {
         "Hausa": "Tuffa",
         "Yoruba": "Apu",
         "Idoma": "ikpochi",
-        "Rakuba": "Amanguro Amimise",
+        "Rukuba": "Amanguro Amimise",
         "Igbo": "Apụl"
     },
 
@@ -11,7 +11,7 @@ words = {
         "Hausa": "Ruwa",
         "Yoruba": "Omi",
         "Idoma": "Enyinkpo",
-        "Rakuba": "Imah",
+        "Rukuba": "Imah",
         "Igbo": "Mmiri"
     },
 
@@ -19,7 +19,7 @@ words = {
         "Hausa": "Littafi",
         "Yoruba": "Iwe",
         "Idoma": "Okpa",
-        "Rakuba": "Atakarda",
+        "Rukuba": "Atakarda",
         "Igbo": "Akwụkwọ"
     },
 
@@ -27,7 +27,7 @@ words = {
         "Hausa": "Farin ciki / Murna",
         "Yoruba": "Ayo",
         "Idoma": "ogweye",
-        "Rakuba": "Imesh",
+        "Rukuba": "Imesh",
         "Igbo": "Obi ụtọ"
     },
 
@@ -35,7 +35,7 @@ words = {
         "Hausa": "Makaranta",
         "Yoruba": "Ile-eko",
         "Idoma": "Unokpa",
-        "Rakuba": "Kachi imasa iwak",
+        "Rukuba": "Kachi imasa iwak",
         "Igbo": "Ụlọ akwụkwọ"
     },
 
@@ -43,7 +43,7 @@ words = {
         "Hausa": "Kare",
         "Yoruba": "Aja",
         "Idoma": "Ewo",
-        "Rakuba": "Iwu",
+        "Rukuba": "Iwu",
         "Igbo": "Nkịta"
     },
 
@@ -51,7 +51,7 @@ words = {
         "Hausa": "Rana",
         "Yoruba": "Oorun",
         "Idoma": "Eno",
-        "Rakuba": "Uhel",
+        "Rukuba": "Uhel",
         "Igbo": "Anyanwụ"
     },
 
@@ -59,7 +59,7 @@ words = {
         "Hausa": "Gida",
         "Yoruba": "Ile",
         "Idoma": "Ole",
-        "Rakuba": "Kikoh",
+        "Rukuba": "Kikoh",
         "Igbo": "Ụlọ"
     },
 
@@ -67,7 +67,7 @@ words = {
         "Hausa": "Kujera",
         "Yoruba": "Aga",
         "Idoma": "Ochi",
-        "Rakuba": "Ikujira",
+        "Rukuba": "Ikujira",
         "Igbo": "Oche"
     },
 
@@ -75,7 +75,7 @@ words = {
         "Hausa": "Kuɗi",
         "Yoruba": "Owo",
         "Idoma": "ijeh",
-        "Rakuba": "Inkarahi",
+        "Rukuba": "Inkarahi",
         "Igbo": "Ego"
     },
 
@@ -83,7 +83,7 @@ words = {
         "Hausa": "Kogi",
         "Yoruba": "Odo",
         "Idoma": "okpa",
-        "Rakuba": "Edeam",
+        "Rukuba": "Edeam",
         "Igbo": "Osimiri"
     },
 
@@ -91,7 +91,7 @@ words = {
         "Hausa": "Fure",
         "Yoruba": "Ododo",
         "Idoma": "ododo",
-        "Rakuba": "Kuvu kuchiching",
+        "Rukuba": "Kuvu kuchiching",
         "Igbo": "Ifuru"
     },
 
@@ -99,7 +99,7 @@ words = {
         "Hausa": "Burodi",
         "Yoruba": "Buredi",
         "Idoma": "igbo",
-        "Rakuba": "Ebredi",
+        "Rukuba": "Ebredi",
         "Igbo": "Achịcha"
     },
 
@@ -107,7 +107,7 @@ words = {
         "Hausa": "Mota",
         "Yoruba": "Oko ayokele",
         "Idoma": "Umoto",
-        "Rakuba": "Umatu",
+        "Rukuba": "Umatu",
         "Igbo": "Ụgbọ ala"
     },
 
@@ -115,7 +115,7 @@ words = {
         "Hausa": "Wata",
         "Yoruba": "Osupa",
         "Idoma": "Oya",
-        "Rakuba": "Uhel",
+        "Rukuba": "Uhel",
         "Igbo": "Ọnwa"
     },
 
@@ -123,7 +123,7 @@ words = {
         "Hausa": "Aboki",
         "Yoruba": "Ore",
         "Idoma": "oklobia",
-        "Rakuba": "Uzanamui",
+        "Rukuba": "Uzanamui",
         "Igbo": "Enyi"
     },
 
@@ -131,7 +131,7 @@ words = {
         "Hausa": "Tebur",
         "Yoruba": "Tabili",
         "Idoma": "ochi olode chor",
-        "Rakuba": "Etebur",
+        "Rukuba": "Etebur",
         "Igbo": "Tebụl"
     },
 
@@ -139,7 +139,7 @@ words = {
         "Hausa": "Ruwan sama",
         "Yoruba": "Ojo",
         "Idoma": "Owo",
-        "Rakuba": "Awuru",
+        "Rukuba": "Awuru",
         "Igbo": "Mmiri ozuzo"
     },
 
@@ -147,7 +147,7 @@ words = {
         "Hausa": "Tsuntsu",
         "Yoruba": "Eye",
         "Idoma": "igbano",
-        "Rakuba": "Ingyul",
+        "Rukuba": "Ingyul",
         "Igbo": "Nnụnụ"
     },
 
@@ -155,7 +155,7 @@ words = {
         "Hausa": "Haske",
         "Yoruba": "Imole",
         "Idoma": "ola omebe",
-        "Rakuba": "Bachai",
+        "Rukuba": "Bachai",
         "Igbo": "Ìhè"
     }
 }
