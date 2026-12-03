@@ -1,3 +1,32 @@
+
+from tkinter import Entry, Label, Tk, Button, StringVar
+from tkinter import ttk
+
+window = Tk()
+window.title("Tribal Dictionary")
+window.geometry("500x300")
+
+entry = Entry(window)
+entry.pack()
+
+language = StringVar()
+
+dropdown = ttk.Combobox(
+    window,
+    textvariable=language,
+    values=["Hausa", "Yoruba", "Idoma", "Rukuba", "Igbo"],
+    state="readonly"
+)
+dropdown.pack()
+
+dropdown.set("Select Language")
+
+
+result = StringVar()
+
+result_label = Label(window, textvariable=result)
+result_label.pack()
+
 words = {
     "Apple": {
         "Hausa": "Tuffa",
@@ -161,14 +190,21 @@ words = {
 }
 
 
-while True:
-    word = input("Enter an English word: ").title()
-
-    if word == "":
-        break
+def search_word():
+    word = entry.get().title()
+    lang = language.get()
 
     if word in words:
-        for language in words[word]:
-            print(language + ":", words[word][language])
+        result.set(words[word][lang])
     else:
-        print("Word not found")
+        result.set("Word not found")
+
+
+button = Button(
+    window,
+    text="Translate",
+    command=search_word
+)
+button.pack()
+
+window.mainloop()
